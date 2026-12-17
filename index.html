@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог фильмов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Мяуфликс</a>
+
+
+    <nav class="navigation">
+        <a href="#home">Главная</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+
+        <button class="theme-button" id="themeButton">
+            Сменить тему
+        </button>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="hero-label">КИМЯУСЕРВИС ДЛЯ ЦЕМУРНИТЕЛЕЙ</span>
+
+                <h1>Мяуфликс</h1>
+
+                <p>
+                    Киносервис самых замурчательных фильмов!
+                    Открой для себя новый Мяумир.
+                </p>
+
+                <a href="#catalog" class="hero-button">
+                    Смотреть каталог
+                </a>
+            </div>
+        </section>
+
+
+        
+        <section class="advantages" id="advantages">
+            <h2>Почему выбирают Мяуфликс?</h2>
+
+            <p class="section-description">
+                Всё необходимое для Мяуютного кимявечера.
+            </p>
+
+            <div class="advantages-grid">
+
+                <article class="advantage-card">
+                    <div class="advantage-icon">🐾</div>
+                    <h3>Большой выбор</h3>
+                    <p>
+                        9999 — уникальных мяуфильмов и мяунимаций.
+                    </p>
+                </article>
+
+                <article class="advantage-card">
+                    <div class="advantage-icon">🎬</div>
+                    <h3>Удобный просмотр</h3>
+                    <p>
+                        Наш мурникальный проигрыватель работает без перебоя.
+                    </p>
+                </article>
+
+                <article class="advantage-card">
+                    <div class="advantage-icon">⭐</div>
+                    <h3>Интересные истории</h3>
+                    <p>
+                        333 — мяуникальных жанров на любой мявкус.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="catalog" id="catalog">
+            <h2>Каталог</h2>
+
+            <div class="movie-grid" id="movieGrid">
+
+                <article class="movie-card" tabindex="0">
+                    <div class="movie-poster poster-1">
+                        <img src="./images/poster-1.png" alt="Постер фильма «Карты, деньги, два кота»">
+                    </div>
+                    <h3>Карты, деньги, два кота</h3>
+                    <p>Четверо приятелей накопили по 25 тысяч фунтов, чтобы один из них мог сыграть в карты с опытным шулером и матерым преступником, известным по кличке Мяу Мурпор</p>
+                    <button class="details-button"
+                        data-movie="Карты, деньги, два кота">
+                        Подробнее
+                    </button>
+                </article>
+
+                <article class="movie-card" tabindex="0">
+                    <div class="movie-poster poster-2">
+                        <img src="./images/poster-2.png" alt="Постер фильма «Котогруз 300»">
+                    </div>
+                    <h3>Котогруз 300</h3>
+                    <p>Котомилиционер расследует исчезновение дочери секретаря райкома.</p>
+                    <button class="details-button"
+                        data-movie="Котогруз 300">
+                        Подробнее
+                    </button>
+                </article>
+
+                <article class="movie-card" tabindex="0">
+                    <div class="movie-poster poster-3">
+                        <img src="./images/poster-3.png" alt="Постер фильма «Мяу Коттер»">
+                    </div>
+                    <h3>Мяу Коттер</h3>
+                    <p>История про 11 летнего Мяу Коттера, который живёт в чулане под лестницей своих тёти и дяди - семьи Мяурслей. Его родители погибли, когда он был котёнком, и с самого детства котёнок терпел унижения от котоственников</p>
+                    <button class="details-button"
+                        data-movie="Мяу Коттер">
+                        Подробнее
+                    </button>
+                </article>
+
+                <article class="movie-card" tabindex="0">
+                    <div class="movie-poster poster-4">
+                        <img src="./images/poster-4.png" alt="Постер фильма «Мяукрафт»">
+                    </div>
+                    <h3>Мяукрафт</h3>
+                    <p>Несколько лет назад офисный сотрудник Мурстив с помощью волшебных артефактов оказался в сказочной стране, где все кубическое и можно создавать разные вещи. Он нашел там счастье и четвероногого друга, но попал в плен к злой колдунье Мяугоше — предводительнице армии боевых свинемур. Некоторое время спустя из-за тех же артефактов в кубическую страну попадают ещё четверо: геймер-неудачник среднего возраста, технически одаренный мальчик, его старшая сестра и их риелторша. Не погибнуть от лап появившихся ночью мямби им помогает освобожденный Мурстив, и теперь всей компании предстоит пройти настоящий квест и противостоять ненавидящей творчество коварной Мяугоше.</p>
+                    <button class="details-button"
+                        data-movie="Мяукрафт">
+                        Подробнее
+                    </button>
+                </article>
+
+                <article class="movie-card" tabindex="0">
+                    <div class="movie-poster poster-5">
+                        <img src="./images/poster-5.png" alt="Постер фильма «Мурстители»">
+                    </div>
+                    <h3>Мурстители</h3>
+                    <p>Мяуки возвращается, и в этот раз он не один. Земля оказывается на грани порабощения, и только лучшие из лучших могут спасти человечество. Глава международной организации Щ. И. Т. Мяу Фьюмуррри собирает выдающихся защитников справедливости и добра. Под предводительством Капитана Мямерики Железный Котёнок, Мяртор, Невероятный Мурлк, Котиный Глаз и Чёрная Мурдова вступают в войну с захватчиком.</p>
+                    <button class="details-button"
+                        data-movie="Мурстители">
+                        Подробнее
+                    </button>
+                </article>
+
+                <article class="movie-card" tabindex="0">
+                    <div class="movie-poster poster-6">
+                        <img src="./images/poster-6.png" alt="Постер фильма «Мурсаж»">
+                    </div>
+                    <h3>Мурсаж</h3>
+                    <p>Его зовут Мяу, и он — фанат турбин и нитроускорителей. Он пытается попасть в автобанду легендарного Домяуника Мурретто, чемпиона опасных и незаконных уличных гонок. Мяу также полицейский, и его задание — втереться в доверие к Мяуретто, подозреваемому в причастности к дерзким грабежам грузовиков, совершаемым прямо на ходу.</p>
+                    <button class="details-button"
+                        data-movie="Мурсаж">
+                        Подробнее
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        
+        <section class="statistics" id="statistics">
+
+            <h2>Статистика Мяуфликса</h2>
+
+            <p class="statistics-description">
+                Узнай больше о нашем замурчательном кинотеатре!
+            </p>
+
+            <div class="statistics-controls">
+                <button class="statistics-button active"
+                        data-set="0">
+                    Каталог
+                </button>
+
+                <button class="statistics-button"
+                        data-set="1">
+                    Популярность
+                </button>
+
+                <button class="statistics-button"
+                        data-set="2">
+                    Активность
+                </button>
+            </div>
+
+            <div class="statistics-grid">
+
+                <article class="statistics-card">
+                    <h3>Фильмы</h3>
+
+                    <svg class="statistics-svg"
+                        viewBox="0 0 180 180"
+                        role="img"
+                        aria-label="Количество фильмов">
+
+                        <rect x="0" y="0"
+                            width="180" height="180"
+                            rx="22"
+                            class="svg-background"/>
+
+                        <g class="metric-icon" transform="translate(78 150)">
+                            <rect x="0" y="0" width="24" height="18" rx="3"
+                                fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M7 0 V18 M17 0 V18"
+                                stroke="currentColor" stroke-width="2"/>
+                        </g>
+
+                        <path class="metric-line"
+                            d="M25 145 Q90 120 155 145"/>
+
+                        <circle cx="90" cy="85" r="55"
+                                class="circle-background"/>
+
+                        <circle cx="90" cy="85" r="55"
+                                class="circle-progress"/>
+
+                        <text x="90" y="94"
+                            class="metric-number"
+                            text-anchor="middle">
+                            9999
+                        </text>
+
+
+
+
+                    </svg>
+
+
+                    <p class="statistics-label">
+                        Фильмов в каталоге
+                    </p>
+                </article>
+
+
+                <article class="statistics-card">
+                    <h3>Оценки</h3>
+
+                    <svg class="statistics-svg"
+                        viewBox="0 0 180 180"
+                        role="img"
+                        aria-label="Средняя оценка">
+
+                        <rect x="0" y="0"
+                            width="180" height="180"
+                            rx="22"
+                            class="svg-background"/>
+
+                        <g class="metric-icon" transform="translate(79 150)">
+                            <path d="M11 0 L14.5 7.5 L23 8.5 L17 14.5
+                                    L18.5 23 L11 19 L3.5 23 L5 14.5
+                                    L-1 8.5 L7.5 7.5 Z"
+                                fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linejoin="round"/>
+                        </g>
+
+                        <path class="metric-line"
+                            d="M25 145 Q90 120 155 145"/>
+
+                        <circle cx="90" cy="85" r="55"
+                                class="circle-background"/>
+
+                        <circle cx="90" cy="85" r="55"
+                                class="circle-progress"/>
+
+                        <text x="90" y="94"
+                            class="metric-number"
+                            text-anchor="middle">
+                            98%
+                        </text>
+
+
+
+
+                    </svg>
+
+
+                    <p class="statistics-label">
+                        Положительных оценок
+                    </p>
+                </article>
+
+
+                <article class="statistics-card">
+                    <h3>Зрители</h3>
+
+                    <svg class="statistics-svg"
+                        viewBox="0 0 180 180"
+                        role="img"
+                        aria-label="Активность зрителей">
+
+                        <rect x="0" y="0"
+                            width="180" height="180"
+                            rx="22"
+                            class="svg-background"/>
+
+                        <g class="metric-icon" transform="translate(78 150)">
+                            <circle cx="12" cy="7" r="5"
+                                    fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M2 25 C2 16 22 16 22 25"
+                                fill="none" stroke="currentColor" stroke-width="2"/>
+                        </g>
+
+
+                        <path class="metric-line"
+                            d="M25 145 Q90 120 155 145"/>
+
+                        <circle cx="90" cy="85" r="55"
+                                class="circle-background"/>
+
+                        <circle cx="90" cy="85" r="55"
+                                class="circle-progress"/>
+
+                        <text x="90" y="94"
+                            class="metric-number"
+                            text-anchor="middle">
+                            76%
+                        </text>
+
+
+
+                    </svg>
+
+
+
+                    <p class="statistics-label">
+                        Активность аудитории
+                    </p>
+                </article>
+
+                <p class="statistics-status"
+                    id="statisticsStatus"
+                    aria-live="polite">
+                        Показана статистика каталога.
+                </p>
+
+
+
+
+            </div>
+
+
+
+        </section>
+
+        <section class="three-scene" id="threeScene">
+            <div class="three-scene__container">
+                <h2 class="three-scene__title">Мир Мяуфликса в 3D</h2>
+
+                <p class="three-scene__description">
+                    Исследуй трёхмерную сцену, вращай объекты и меняй настройки.
+                </p>
+
+                <div class="three-scene__layout">
+                    <div class="three-scene__canvas" id="threeCanvas">
+                        <p class="three-scene__loading" id="threeLoading">
+                            Загрузка 3D-сцены...
+                        </p>
+                    </div>
+
+                    <div class="three-scene__controls">
+                        <label class="three-scene__control">
+                            <span>Скорость вращения</span>
+                            <input
+                                type="range"
+                                id="threeSpeed"
+                                min="0"
+                                max="3"
+                                step="0.1"
+                                value="1"
+                            >
+                            <span id="threeSpeedValue">1.0</span>
+                        </label>
+
+                        <label class="three-scene__control">
+                            <span>Цвет объектов</span>
+                            <input
+                                type="color"
+                                id="threeColor"
+                                value="#FF1087"
+                            >
+                        </label>
+
+                        <button
+                            class="three-scene__button"
+                            id="threePause"
+                            type="button"
+                        >
+                            Пауза
+                        </button>
+
+                        <p class="three-scene__hint">
+                            Перетаскивай мышью, чтобы вращать сцену.
+                            Колесо мыши меняет приближение.
+                        </p>
+                    </div>
+                </div>
+
+                <p
+                    class="three-scene__status"
+                    id="threeStatus"
+                    aria-live="polite"
+                ></p>
+            </div>
+        </section>
+
+
+
+        <section class="contacts" id="contacts">
+            <h2>Смяжитесь с нами</h2>
+
+            <p>
+                Контакты наших замурчательных менеджеров!
+            </p>
+
+            <div class="contacts-content">
+                <p>Почта: myrmyrmyr@gmail.com</p>
+                <p>Телефон: 8 800 555 35 35</p>
+            </div>
+
+            <a href="#home" class="back-to-top">
+                Мяверх ↑
+            </a>
+        </section>
+
+
+
+
+    </main>
+
+    <div class="modal" id="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+        aria-hidden="true">
+
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose"
+                aria-label="Закрыть окно">
+                ×
+            </button>
+
+            <h2 id="modalTitle">Название фильма</h2>
+            <p id="modalDescription" class="modal-description">
+                Описание фильма.
+            </p>
+        </div>
+    </div>
+
+    <div class="loader" id="loader" aria-label="Загрузка">
+        <div class="loader-circle"></div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+    <noscript>
+    <div class="noscript-message">
+        Для работы переключения темы, анимаций
+        и интерактивных элементов необходимо включить JavaScript.
+        Основное содержимое сайта доступно без него.
+    </div>
+</noscript>
+
+</body>
+</html>
